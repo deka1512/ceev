@@ -1,8 +1,24 @@
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-15',
   devtools: { enabled: true },
+  ssr: true,
   modules: ['@nuxt/ui'],
   css: ['~/assets/css/main.css'],
+  nitro: {
+    prerender: {
+      crawlLinks: true,
+      failOnError: true,
+      routes: [
+        '/',
+        '/eglise',
+        '/leadership',
+        '/enseignements',
+        '/vie-eglise',
+        '/contact',
+        '/dimes-et-offrandes'
+      ]
+    }
+  },
   app: {
     head: {
       htmlAttrs: { lang: 'fr' },
