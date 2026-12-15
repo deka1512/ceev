@@ -2,7 +2,7 @@
 const props = withDefaults(defineProps<{
   src: string
   alt: string
-  ratio?: '4/3' | '16/9' | '3/2' | '1/1'
+  ratio?: '4/3' | '16/9' | '3/2' | '1/1' | '4/5'
   position?: string
 }>(), {
   ratio: '4/3',
