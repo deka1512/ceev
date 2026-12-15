@@ -7,6 +7,7 @@ const links = [
   { label: 'Leadership', to: '/leadership' },
   { label: 'Enseignements', to: '/enseignements' },
   { label: 'Vie de l’église', to: '/vie-eglise' },
+  { label: 'Dîmes & offrandes', to: '/dimes-et-offrandes' },
   { label: 'Nous visiter', to: '/contact' }
 ]
 </script>
