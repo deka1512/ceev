@@ -70,3 +70,24 @@ body {
     transition-duration: .01ms !important;
   }
 }
+
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(circle at 82% 18%, rgb(216 168 78 / 15%), transparent 28rem),
+    linear-gradient(135deg, #142d4e 0%, #0c2038 72%);
+}
+.page-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 28rem;
+  height: 28rem;
+  right: -12rem;
+  bottom: -20rem;
+  border: 1px solid rgb(255 255 255 / 14%);
+  border-radius: 50%;
+  box-shadow: 0 0 0 3rem rgb(255 255 255 / 3%), 0 0 0 6rem rgb(255 255 255 / 2%);
+}
