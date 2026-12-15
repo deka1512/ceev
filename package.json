@@ -1,0 +1,23 @@
+{
+  "name": "ceev-paris",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.80",
+    "@nuxt/ui": "^4.13.2",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.25",
+    "vue-router": "^5.0.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
