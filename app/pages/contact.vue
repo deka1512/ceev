@@ -1,0 +1,20 @@
+<script setup lang="ts">
+useSeoMeta({title:'Nous visiter — CEEV Paris',description:'Préparez votre visite à CEEV Paris à Saint-Ouen-sur-Seine. Adresse, accès et contact.'})
+const address='60 avenue du Capitaine Glarner, 93400 Saint-Ouen-sur-Seine, France'
+const mapUrl='https://www.google.com/maps/search/?api=1&query=60%20avenue%20du%20Capitaine%20Glarner%2C%2093400%20Saint-Ouen-sur-Seine'
+</script>
+<template>
+<div>
+ <section class="page-hero"><div class="container-page py-20 sm:py-24"><p class="eyebrow text-[var(--ceev-accent-light)]">Nous rencontrer</p><h1 class="mt-5 max-w-4xl text-4xl font-extrabold text-white sm:text-6xl">Votre visite à CEEV Paris commence ici.</h1><p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">Vous souhaitez participer à un culte, poser une question ou prendre contact ? Nous serons heureux de vous orienter.</p></div></section>
+ <section class="section-space bg-white"><div class="container-page grid gap-8 lg:grid-cols-[1fr_.8fr]">
+  <div class="rounded-[1.75rem] border border-[var(--ceev-border)] p-8 sm:p-10"><p class="eyebrow">Informations pratiques</p><h2 class="mt-4 text-3xl font-extrabold text-[var(--ceev-primary)]">Où nous trouver ?</h2>
+   <div class="mt-9 flex gap-4"><span class="grid size-12 shrink-0 place-items-center rounded-xl bg-[#EAF0F6] text-[var(--ceev-primary)]"><UIcon name="i-lucide-map-pin" class="size-6" /></span><div><h3 class="font-bold text-[var(--ceev-primary)]">Adresse</h3><p class="mt-2 leading-7 text-[var(--ceev-muted)]">{{address}}</p><a :href="mapUrl" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-[var(--ceev-secondary)]">Ouvrir l’itinéraire <UIcon name="i-lucide-arrow-up-right" /></a></div></div>
+   <div class="my-8 h-px bg-[var(--ceev-border)]" /><div class="flex gap-4"><span class="grid size-12 shrink-0 place-items-center rounded-xl bg-[#EAF0F6] text-[var(--ceev-primary)]"><UIcon name="i-lucide-train-front" class="size-6" /></span><div><h3 class="font-bold text-[var(--ceev-primary)]">Transports</h3><p class="mt-2 leading-7 text-[var(--ceev-muted)]">Métro ligne 13, arrêt Garibaldi (indication publiée sur Facebook).</p></div></div>
+   <div class="my-8 h-px bg-[var(--ceev-border)]" /><div class="flex gap-4"><span class="grid size-12 shrink-0 place-items-center rounded-xl bg-[#EAF0F6] text-[var(--ceev-primary)]"><UIcon name="i-lucide-clock" class="size-6" /></span><div><h3 class="font-bold text-[var(--ceev-primary)]">Culte dominical</h3><p class="mt-2 leading-7 text-[var(--ceev-muted)]">10 h 30 le dimanche, selon une publication publique. Merci de confirmer l’horaire avant votre déplacement.</p></div></div>
+  </div>
+  <div class="flex flex-col gap-6"><div class="rounded-[1.75rem] bg-[var(--ceev-primary)] p-8 text-white"><UIcon name="i-lucide-mail" class="size-9 text-[var(--ceev-accent-light)]" /><h2 class="mt-5 text-2xl font-extrabold">Écrivez-nous</h2><p class="mt-3 leading-7 text-slate-300">Pour une question, une demande d’information ou pour confirmer un rendez-vous.</p><a href="mailto:ceevparis@gmail.com" class="mt-5 inline-block font-bold text-[var(--ceev-accent-light)]">ceevparis@gmail.com</a><UButton to="mailto:ceevparis@gmail.com" color="warning" trailing-icon="i-lucide-send" class="mt-7 rounded-full px-6 font-bold text-[var(--ceev-navy)]">Envoyer un e-mail</UButton></div>
+   <div class="rounded-[1.75rem] border border-[var(--ceev-border)] bg-[var(--ceev-background)] p-8"><UIcon name="i-lucide-facebook" class="size-8 text-[var(--ceev-secondary)]" /><h2 class="mt-4 text-xl font-bold text-[var(--ceev-primary)]">Suivez les annonces</h2><p class="mt-2 text-sm leading-7 text-[var(--ceev-muted)]">Consultez les actualités officielles pour les événements et les éventuelles modifications d’horaires.</p><a href="https://www.facebook.com/p/Eglise-CEEV-Paris-100091583380390/" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[var(--ceev-secondary)]">Page Facebook officielle <UIcon name="i-lucide-arrow-up-right" /></a></div>
+  </div>
+ </div></section>
+</div>
+</template>
