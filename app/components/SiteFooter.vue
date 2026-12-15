@@ -16,6 +16,7 @@ const facebookUrl = 'https://www.facebook.com/p/Eglise-CEEV-Paris-10009158338039
           <NuxtLink to="/leadership" class="hover:text-white">Leadership & intervenants</NuxtLink>
           <NuxtLink to="/enseignements" class="hover:text-white">Enseignements</NuxtLink>
           <NuxtLink to="/vie-eglise" class="hover:text-white">Vie de l'église</NuxtLink>
+          <NuxtLink to="/dimes-et-offrandes" class="hover:text-white">Dîmes & offrandes</NuxtLink>
         </div>
       </div>
       <div>
