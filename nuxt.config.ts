@@ -29,12 +29,6 @@ export default defineNuxtConfig({
     fallback: 'light',
     classSuffix: ''
   },
-  ui: {
-    colors: {
-      primary: 'blue',
-      neutral: 'slate'
-    }
-  },
   typescript: {
     strict: true,
     typeCheck: true
